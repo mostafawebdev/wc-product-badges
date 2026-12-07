@@ -1,0 +1,115 @@
+.pbadge .pbadge-intro {
+	max-width: 820px;
+	color: #50575e;
+}
+
+.pbadge-table {
+	margin: 12px 0 24px;
+}
+
+.pbadge-muted {
+	color: #787c82;
+	font-size: 12px;
+}
+
+.pbadge-col-status {
+	width: 48px;
+}
+
+.pbadge-col-actions {
+	width: 170px;
+	white-space: nowrap;
+}
+
+.pbadge-inline {
+	display: inline;
+	margin-left: 4px;
+}
+
+.pbadge-danger {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.pbadge-empty {
+	padding: 12px 16px;
+	max-width: 820px;
+	background: #fff;
+	border: 1px dashed #c3c4c7;
+	color: #50575e;
+}
+
+.pbadge-switch {
+	width: 34px;
+	height: 18px;
+	padding: 0;
+	border: 0;
+	border-radius: 9px;
+	background: #c3c4c7;
+	position: relative;
+	cursor: pointer;
+}
+
+.pbadge-switch span {
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #fff;
+	transition: left 0.15s ease;
+}
+
+.pbadge-switch.is-on {
+	background: #2271b1;
+}
+
+.pbadge-switch.is-on span {
+	left: 18px;
+}
+
+.pbadge-multi {
+	min-width: 240px;
+}
+
+.pbadge-verdict {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.pbadge-verdict--yes {
+	background: #edfaef;
+	color: #1a7f37;
+}
+
+.pbadge-verdict--no {
+	background: #f6f7f7;
+	color: #646970;
+}
+
+.pbadge-preview {
+	max-width: 320px;
+	padding: 18px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.pbadge-preview__product {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.pbadge-preview__title {
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.pbadge-preview__price {
+	color: #50575e;
+}

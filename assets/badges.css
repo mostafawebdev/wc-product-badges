@@ -1,0 +1,46 @@
+/*
+ * The badges. This file loads on the shop and on the product page; the admin
+ * loads it too, so the rule tester previews exactly what a customer sees.
+ */
+.pbadge-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 4px 0;
+}
+
+.pbadge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	line-height: 1.6;
+}
+
+.pbadge--new {
+	background: #1d2327;
+	color: #fff;
+}
+
+.pbadge--sale {
+	background: #b32d2e;
+	color: #fff;
+}
+
+.pbadge--low {
+	background: #f0b849;
+	color: #1d2327;
+}
+
+.pbadge--dark {
+	background: #646970;
+	color: #fff;
+}
+
+.pbadge--custom {
+	background: transparent;
+	border: 1px solid currentColor;
+}
